@@ -5,6 +5,7 @@ Returns active products. Falls back to local product data if Supabase is not con
 `POST /api/uploads/sign`
 
 Creates signed Supabase Storage upload details for pet photos.
+
 Validates:
 - image file type
 - file size
@@ -13,6 +14,7 @@ Validates:
 `POST /api/checkout/session`
 
 Creates a Stripe Checkout Session after server-side validation.
+
 Validates:
 - product exists
 - color is allowed
@@ -24,6 +26,7 @@ Validates:
 `POST /api/stripe/webhook`
 
 Handles Stripe webhook events.
+
 Currently supports:
 - checkout.session.completed
 Updates:
