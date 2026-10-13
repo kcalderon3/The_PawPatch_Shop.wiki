@@ -1,13 +1,13 @@
-Install dependencies:
+### Install dependencies:
 `pnpm install`
 
-Run locally:
+### Run locally:
 `pnpm run dev`
 
-Build:
+### Build:
 `pnpm run build`
 
-Preview production build:
+### Preview production build:
 `pnpm run preview`
 
 The Vite dev server binds to 127.0.0.1.
